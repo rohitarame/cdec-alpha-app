@@ -8,7 +8,7 @@ terraform {
   backend "s3" {
     bucket  = "cdec-alpha-terraform-state-11"
     key     = "frontend/terraform.tfstate"
-    region  = "eu-north-1"
+    region  = "eu-west-1"
     encrypt = true
     # profile = "terraform-sessions"
 
